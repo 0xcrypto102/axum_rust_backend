@@ -1,0 +1,23 @@
+[package]
+name = "knight"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.6.18"
+tokio = { version = "1.28.1", features = ["full"] }
+serde = { version = "1.0.163", features = ["derive"] }
+serde_json = "1.0.96"
+validator = { version = "0.16.1", features = ["derive"] }
+diesel = { version = "2.1.0", features = ["postgres", "r2d2", "chrono", "uuid"] }
+diesel_migrations = "2.1.0"
+dotenvy = "0.15"
+r2d2 = "0.8.10"
+envconfig = "0.10.0"
+tracing = "0.1.37"
+tracing-subscriber = "0.3.17"
+tower-http = "0.6.6"
+chrono = { version = "0.4", features = ["serde"] }
+jsonwebtoken = "9.3.1"
+ethers = "2.0.14"
+rand = "0.9.2"
